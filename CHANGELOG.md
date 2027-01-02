@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Optional tenant-scoped release review at `/release-review` for a server-owned evidence snapshot.
+
 - **Matrix Cloud Admin design preview** at
   `/preview/agent-matrix/project/index.html`. Ships the design handoff
   bundle (HTML + 4 JSX modules + 35 KB styles.css) as Next.js static
